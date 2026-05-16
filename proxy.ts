@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const adminCookie = request.cookies.get("chutopremios_admin_session")?.value;
   const tokenSeguro = process.env.ADMIN_SESSION_TOKEN;
 
